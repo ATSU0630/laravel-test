@@ -1,16 +1,10 @@
 <?php
-
 use Illuminate\Support\Facades\Route;
+use Illuminate\Http\Request;
 use App\Http\Controllers\TestController;
-/*
-|--------------------------------------------------------------------------
-| Web Routes
-|--------------------------------------------------------------------------
-|
-| Here is where you can register web routes for your application. These
-| routes are loaded by the RouteServiceProvider within a group which
-| contains the "web" middleware group. Now create something great!
-|
-*/
 
+// フォームを表示
 Route::get('/', [TestController::class, 'index']);
+
+// フォーム送信処理
+Route::post('/calculate', [TestController::class, 'calculate']);
